@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TutorUnlock &#183; Privacy Policy</title>
+<meta name="description" content="TutorUnlock privacy policy. No accounts, no ads, no analytics, no tracking. Everything stays on the device. Data Not Collected.">
+<link rel="canonical" href="https://tutorunlock.com/privacy.html">
+<link rel="icon" type="image/png" href="tutorunlock-icon.png">
+<link rel="apple-touch-icon" href="tutorunlock-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --ink:#1d2330;
+  --muted:#697084;
+  --line:#e7e9f2;
+  --blue:#2f7df6;
+  --blue-deep:#1c59c4;
+  --blue-soft:#eaf1fe;
+  --blue-border:#d4e3fd;
+  --pink:#f0b6c5;
+  --pink-soft:#fdeef2;
+  --mint-soft:#e9f8f0;
+  --mint-border:#c7ecd7;
+  --mint:#2faa6a;
+  --amber-soft:#fff6e7;
+  --amber-border:#f4e1bb;
+  --amber:#d99320;
+  --card:#ffffff;
+  --radius:22px;
+  --shadow:0 14px 36px rgba(40,60,120,.09);
+  --shadow-sm:0 6px 18px rgba(40,60,120,.07);
+  --font-disp:"Fraunces",Georgia,serif;
+  --font-body:"Nunito",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:17px;
+  background:
+    radial-gradient(900px 500px at 12% -8%, #e7eefe 0%, rgba(231,238,254,0) 60%),
+    radial-gradient(800px 520px at 100% 4%, #fbe9f0 0%, rgba(251,233,240,0) 55%),
+    linear-gradient(180deg,#eef3fc 0%,#f6f1f6 100%);
+  background-attachment:fixed;
+}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px 80px}
+
+/* hero */
+.hero{padding:54px 0 26px;text-align:center}
+.hero-icon{width:104px;height:104px;border-radius:24px;display:block;margin:0 auto 20px;
+  box-shadow:0 16px 34px rgba(40,60,120,.20);border:1px solid rgba(255,255,255,.55)}
+.kicker{
+  display:inline-block;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  font-size:.72rem;color:var(--blue-deep);background:var(--blue-soft);
+  border:1px solid var(--blue-border);padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{
+  font-family:var(--font-disp);font-weight:600;font-size:clamp(2.3rem,8vw,3.4rem);
+  line-height:1.02;margin:0 0 14px;letter-spacing:-.01em;
+}
+.hero h1 .dot{color:var(--blue)}
+.hero p{font-size:1.12rem;color:var(--muted);max-width:30em;margin:0 auto}
+
+/* table of contents */
+.toc{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);padding:20px 22px;margin:26px 0 8px;
+}
+.toc h2{font-family:var(--font-body);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);margin:0 0 12px;font-weight:800}
+.toc ol{margin:0;padding:0;list-style:none;columns:2;column-gap:26px}
+.toc li{margin:0 0 9px;break-inside:avoid;font-size:.96rem}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:.15s}
+.toc a:hover{color:var(--blue-deep);border-bottom-color:var(--blue)}
+@media(max-width:520px){.toc ol{columns:1}}
+
+/* sections */
+section{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:30px 28px;margin:20px 0;
+}
+section h2{
+  font-family:var(--font-disp);font-weight:600;font-size:1.62rem;line-height:1.15;
+  margin:0 0 14px;letter-spacing:-.01em;scroll-margin-top:18px;
+  position:relative;padding-bottom:14px;
+}
+section h2::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:3px;border-radius:3px;
+  background:linear-gradient(90deg,var(--blue),var(--pink))}
+section h3{font-family:var(--font-disp);font-weight:600;font-size:1.18rem;margin:26px 0 10px}
+p{margin:0 0 14px}
+a{color:var(--blue-deep)}
+strong{font-weight:800}
+code{
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.86em;
+  background:#eef1f8;color:#1f3a78;padding:2px 7px;border-radius:6px;border:1px solid #e0e5f2;
+  white-space:nowrap;
+}
+ul{margin:0 0 14px;padding-left:1.2em}
+ul li{margin:0 0 8px}
+
+/* numbered steps */
+ol.steps{list-style:none;counter-reset:step;padding:0;margin:0 0 6px}
+ol.steps>li{counter-increment:step;position:relative;padding-left:48px;margin:0 0 18px;min-height:32px}
+ol.steps>li::before{
+  content:counter(step);position:absolute;left:0;top:-1px;width:31px;height:31px;border-radius:50%;
+  background:var(--blue);color:#fff;font-weight:800;font-size:.98rem;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 5px 12px rgba(47,125,246,.32);
+}
+ol.steps.sub>li::before{background:var(--ink);box-shadow:0 4px 10px rgba(29,35,48,.22);width:27px;height:27px;font-size:.85rem}
+
+/* callouts */
+.callout{border-radius:16px;padding:16px 18px;margin:18px 0;font-size:.98rem}
+.callout p:last-child{margin-bottom:0}
+.callout .lbl{display:block;font-weight:800;margin-bottom:4px}
+.c-why{background:var(--blue-soft);border:1px solid var(--blue-border);border-left:4px solid var(--blue)}
+.c-tip{background:var(--mint-soft);border:1px solid var(--mint-border);border-left:4px solid var(--mint)}
+.c-tip .lbl{color:#1d7a4c}
+.c-warn{background:var(--amber-soft);border:1px solid var(--amber-border);border-left:4px solid var(--amber)}
+.c-warn .lbl{color:#9a6a14}
+
+/* schemes list */
+.schemes{list-style:none;padding:0;margin:14px 0 4px;display:flex;flex-direction:column;gap:8px}
+.schemes li{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.schemes li span{font-weight:700}
+
+/* screenshots */
+figure.shot{margin:26px 0;display:flex;flex-direction:column;align-items:center}
+.phone{width:248px;max-width:74vw;background:#0e1220;padding:9px;border-radius:34px;
+  box-shadow:0 20px 44px rgba(28,42,86,.26), inset 0 0 0 1px rgba(255,255,255,.06)}
+.phone img{width:100%;display:block;border-radius:26px}
+figure.shot figcaption{margin-top:13px;font-size:.85rem;color:var(--muted);text-align:center;max-width:330px}
+
+/* faq */
+.faq{border-top:1px solid var(--line);padding:16px 0}
+.faq:first-of-type{border-top:none;padding-top:4px}
+.faq .q{font-weight:800;margin:0 0 6px;font-size:1.02rem}
+.faq p{margin:0 0 8px}
+.faq ol.steps{margin-top:8px}
+
+/* footer */
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:30px 0 0}
+footer .sig{font-family:var(--font-disp);font-style:italic}
+
+/* load reveal */
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(14px);animation:rise .6s cubic-bezier(.2,.7,.3,1) forwards}
+  .hero{animation:rise .6s cubic-bezier(.2,.7,.3,1) forwards}
+  section:nth-of-type(1){animation-delay:.04s}
+  @keyframes rise{to{opacity:1;transform:none}}
+}
+
+.updated{color:var(--muted);font-style:italic;font-size:.98rem;margin:10px 0 0}
+section ul{padding-left:1.3rem;margin:0 0 14px}
+section li{margin:0 0 8px}
+.foot-links{margin:0 0 8px}
+.foot-links a{color:var(--muted);text-decoration:none;margin:0 10px;font-weight:700}
+.foot-links a:hover{color:var(--blue-deep)}
+.foot-links a[aria-current]{color:var(--ink)}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <a href="index.html"><img class="hero-icon" alt="TutorUnlock app icon" src="tutorunlock-icon.png"></a>
+    <span class="kicker">Privacy Policy</span>
+    <h1>Privacy<span class="dot">.</span></h1>
+    <p>TutorUnlock is built so your family&#8217;s information stays on your device.</p>
+    <p class="updated">Effective 27 November 2026</p>
+  </header>
+
+  <section id="short" class="reveal">
+    <h2>The short version</h2>
+    <ul>
+      <li>TutorUnlock collects no personal data. Its App Store privacy label is <strong>Data Not Collected</strong>.</li>
+      <li>Everything the app needs stays on the iPhone or iPad it is installed on.</li>
+      <li>No accounts, no ads, no analytics, no tracking, no in-app purchases and no TutorUnlock server.</li>
+      <li>I never receive your child&#8217;s name, their app usage, or anything else from the app.</li>
+    </ul>
+  </section>
+
+  <section id="who" class="reveal">
+    <h2>Who I am</h2>
+    <p>TutorUnlock is a free iPhone and iPad app made by Swith Bell, an independent developer in Ontario, Canada. In this policy, &#8220;I&#8221; and &#8220;me&#8221; mean me, the developer, and &#8220;the app&#8221; means TutorUnlock. You can reach me at <a href="mailto:swithbell@icloud.com">swithbell@icloud.com</a>.</p>
+  </section>
+
+  <section id="saved" class="reveal">
+    <h2>What the app saves on the device</h2>
+    <p>To work, the app keeps a small amount of information on the device itself:</p>
+    <ul>
+      <li><strong>A child profile:</strong> the first name or nickname you type and the emoji you pick. You can use any nickname you like.</li>
+      <li><strong>Your settings:</strong> daily learning goals, how much fun time is earned, any daily cap, schedules, nicknames for learning apps and any optional open link you type for a learning app.</li>
+      <li><strong>Your app choices:</strong> the learning apps and fun apps you pick in Apple&#8217;s picker. Apple gives the app private tokens for these, not a readable list of app names.</li>
+      <li><strong>Progress:</strong> how many learning minutes have been counted today and how much fun time has been earned.</li>
+      <li><strong>Your parent PIN:</strong> stored in the device&#8217;s Keychain as a salted, scrambled code (a hash), not as the PIN itself.</li>
+    </ul>
+    <p>All of this stays on the device. It is not sent to me or to anyone else.</p>
+  </section>
+
+  <section id="screentime" class="reveal">
+    <h2>Screen Time and Apple&#8217;s Family Controls</h2>
+    <p>TutorUnlock uses Apple&#8217;s Screen Time tools (Family Controls, Device Activity and Managed Settings) to count learning time and to shield and unlock fun apps. When you first open the app, iOS asks you to allow this.</p>
+    <p>Apple designed these tools with privacy built in. The app sees private tokens and minutes used, not what your child does inside an app, their messages, or their browsing. Screen Time information is handled by iOS on the device under <a href="https://www.apple.com/legal/privacy/">Apple&#8217;s privacy policy</a>. TutorUnlock does not copy it off the device.</p>
+    <p>You can turn off TutorUnlock&#8217;s access at any time in the iOS Settings app under Screen Time.</p>
+  </section>
+
+  <section id="notcollect" class="reveal">
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not ask for or collect email addresses, phone numbers, photos, contacts or location.</li>
+      <li>It has no sign-in and no account.</li>
+      <li>It has no advertising, no advertising IDs, no analytics, no crash-reporting service and no third-party code that collects data.</li>
+      <li>It does not sync through iCloud and does not talk to any TutorUnlock server. There is no server.</li>
+      <li>I do not sell, rent or share any information, because I do not have any.</li>
+    </ul>
+  </section>
+
+  <section id="notifications" class="reveal">
+    <h2>Notifications</h2>
+    <p>If you allow notifications, reminders are scheduled on the device itself. No server is involved.</p>
+  </section>
+
+  <section id="children" class="reveal">
+    <h2>Children&#8217;s privacy</h2>
+    <p>TutorUnlock is made for families, and a parent or guardian sets it up on the child&#8217;s device. Because the app collects no personal information from anyone, including children, it does not collect personal information from children under 13 as described in the U.S. Children&#8217;s Online Privacy Protection Act (COPPA). The child&#8217;s nickname and settings never leave the device.</p>
+    <p>I aim to handle personal information in line with Canada&#8217;s Personal Information Protection and Electronic Documents Act (PIPEDA). In practice that is simple: I do not collect it.</p>
+  </section>
+
+  <section id="backups" class="reveal">
+    <h2>Device backups</h2>
+    <p>If you back up the device to iCloud or to a computer, that backup normally includes the app&#8217;s settings, as it does for most apps. Apple runs iCloud backups. I have no access to them.</p>
+  </section>
+
+  <section id="delete" class="reveal">
+    <h2>Deleting the app&#8217;s data</h2>
+    <p>To remove everything, delete TutorUnlock from the device. This removes its settings and progress and releases all of its shields. On the next install the app clears any leftover PIN, so you start fresh. An older device backup may still hold a copy until that backup is replaced or deleted. The <a href="support.html">Help &amp; Setup Guide</a> explains how to delete it if you have turned off app deletion in Screen Time.</p>
+  </section>
+
+  <section id="website" class="reveal">
+    <h2>This website</h2>
+    <p>tutorunlock.com has no cookies, no analytics and no ads. Its fonts and pictures are served from the site itself. The site is hosted on GitHub Pages. Like most web hosts, GitHub may keep standard server logs, such as IP addresses, for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. Links to the App Store and other sites are covered by those sites&#8217; own privacy policies.</p>
+  </section>
+
+  <section id="changes" class="reveal">
+    <h2>Changes to this policy</h2>
+    <p>If the app changes in a way that affects your privacy, I will update this page and the date at the top before the change takes effect.</p>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Questions</h2>
+    <p>Email me at <a href="mailto:swithbell@icloud.com">swithbell@icloud.com</a>. If you are in Canada and have a privacy concern I can&#8217;t resolve, you can also contact the <a href="https://www.priv.gc.ca/">Office of the Privacy Commissioner of Canada</a>.</p>
+  </section>
+
+  <footer>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+    <p class="sig">TutorUnlock &#183; &#169; 2026 Swith Bell &#183; <a href="mailto:swithbell@icloud.com">swithbell@icloud.com</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
